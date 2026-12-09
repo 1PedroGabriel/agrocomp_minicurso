@@ -26,7 +26,7 @@ A IA cresce ao longo do dia:
 | Limiar | a regra é escrita por nós | 01 e 02 |
 | K-means | agrupa pixels e curvas parecidos, sem rótulos | 02, 05 e 07 |
 | Random Forest | aprende a regra com exemplos rotulados | 03 |
-| YOLO | rede neural pré-treinada que detecta animais | 06 |
+| YOLO | rede neural pré-treinada que detecta objetos: bois, cerejas de café, plantas daninhas | 06 e 09 |
 
 ## Seções
 
@@ -37,15 +37,16 @@ A IA cresce ao longo do dia:
 | 03. Mapa de manejo da pastagem | onde está cada zona de manejo? |
 | 04. Falhas de stand por imagem de drone | replantar ou não? |
 | 05. Série temporal de NDVI da soja | qual talhão visitar primeiro? |
-| 06. Detecção e contagem de bovinos com YOLO | a lotação passa da capacidade? |
+| 06. Detecção e contagem de bovinos com YOLO | retirar animais? algum animal isolado? |
 | 07. NDVI em volta de Grajaú por satélite | por onde começar a visita? |
 | 08. De uma pasta de fotos a um mapa | quais pontos visitar? |
+| 09. Mini-projeto em duplas | colher o café? pulverizar só as manchas de daninha? |
 | Opcional 03. Severidade de doença em folha | aplicar ou monitorar? |
 | Opcional 04. Contagem de sementes | a semeadora está regulada? |
 
 ## Arquivos
 
 - `praticas.ipynb`: o notebook das práticas.
-- `pacotes/`: os dados em zip, baixados pela célula de Preparação.
+- `pacotes/`: os dados e os modelos em zip, baixados pela célula de Preparação (e na seção 09). Tudo funciona sem depender de outros sites.
 - `FONTES_DOS_DADOS.md`: origem e licença de cada dado.
 - `qr_praticas.png`: o QR code das práticas.
