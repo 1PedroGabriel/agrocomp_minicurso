@@ -6,7 +6,7 @@ Minicurso de visão computacional e IA aplicadas à agropecuária, com Python e 
 
 <img src="qr_praticas.png" width="240" alt="QR code que abre as práticas no Colab">
 
-**[Abrir as práticas no Colab](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/praticas.ipynb)**
+**[Abrir as práticas no Colab](https://colab.research.google.com/github/1PedroGabriel/agrovisao/blob/main/praticas.ipynb)**
 
 1. Abra o link (ou aponte a câmera para o QR code). Não precisa instalar nada.
 2. No Colab, vá em **Arquivo > Salvar uma cópia no Drive** e trabalhe na sua cópia.
