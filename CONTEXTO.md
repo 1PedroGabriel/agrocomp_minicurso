@@ -39,6 +39,7 @@ O mini-projeto não perde tempo.
 
 ## 3. Regras de conteúdo e de código
 
+- **Linguagem que leigo entende.** Evite termos técnicos de campo ou de computação que um leigo não conheça. Ex.: "divisão do pasto" em vez de "piquete" (variáveis `divisoes`, `area_divisao_ha`). Sem "a turma", "o professor", "o aluno" no texto do aluno: use imperativo ou "você". Nunca "aula".
 - Todo exemplo é de visão computacional, IA ou Python **aplicados à agropecuária**. Nada de gesso, mineração ou veículos.
 - Não dizer que Grajaú tem soja ou eucalipto (não está confirmado): use "região" ou "Maranhão". Bovinocultura e pastagem podem ser ligadas a Grajaú. Imagens podem ser de qualquer lugar.
 - Não há seção "opcional": ou entra, ou sai.
