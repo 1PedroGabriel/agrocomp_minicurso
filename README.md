@@ -43,7 +43,7 @@ Ao longo do dia, a regra passa de nós para a máquina:
 | **Parte 2. IA e visão computacional** | |
 | 2.1 A turma ensina a máquina: mapa de manejo da pastagem | onde manter, vedar e adubar ou ir olhar? |
 | 2.2 Doença na folha: a turma ensina uma rede neural | chamar o técnico ou não? |
-| 2.3 Detecção e contagem de bovinos com YOLO | retirar animais? algum animal isolado? |
+| 2.3 Detecção e contagem de bovinos com YOLO (foto de drone e vídeo do curral) | retirar animais? algum animal isolado? liberar o lote ou recontar? |
 | 2.4 Mini-projeto em duplas | colher o café? pulverizar só as manchas de daninha? |
 
 ## Arquivos

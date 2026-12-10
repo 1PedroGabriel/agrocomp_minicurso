@@ -12,3 +12,7 @@
 - `modelos/gado_drone.pt`: cattle-detection-yolov8 (https://huggingface.co/nsagatov1/cattle-detection-yolov8), AGPL-3.0. `yolo26n.pt`: Ultralytics YOLO26n, AGPL-3.0.
 - `modelos/cafe_croppie.pt`, `cafe/ramo_*.jpg` e `cafe_gabarito.csv`: Croppie (https://huggingface.co/rgautroncgiar/croppie_coffee_ug), modelo GPL-3.0; fotos CC BY-SA 4.0 (Producers Direct e Alliance Bioversity & CIAT).
 - `modelos/daninha_folha_larga.pt`: broadleaf-weed-detector (https://huggingface.co/llama-farm/broadleaf-weed-detector), CC BY 4.0. `daninha/ponto_*.jpg`: fotos de drone do conjunto Roboflow weeds-wf1tx/weeds-uwzed, CC BY 4.0.
+
+## Vídeos do curral (2.3)
+
+- `curral/brete_1.mp4`, `brete_2.mp4`, `brete_3.mp4`: vídeos de celular (848 × 480, 30 quadros/s) de bois Brangus saindo do brete, Estância La Cordillera, Rivera (Uruguai); 9, 9 e 8 animais. Vídeos Toros5, Toros6 e Toros7 do conjunto, sem alteração. dos Santos, Ernesto; Guterrez, Bruna; Bedin, Ricardo (2025), “Counting cattle Dataset: Supporting livestock Multi Objetct Tracking”, Mendeley Data, V1, doi: 10.17632/dk54zg67dd.1. CC BY 4.0.
