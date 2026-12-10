@@ -50,4 +50,6 @@ Ao longo do dia, a regra passa de nós para a máquina:
 - `parte1_processamento_de_imagens/` e `parte2_ia_e_visao_computacional/`: em cada pasta, `praticas.ipynb` (turma) e `apresentacao.ipynb` (professor).
 - `pacotes/`: dados e modelos em zip, baixados pela célula de Preparação (e na seção 2.4). Tudo funciona sem login e sem chave de API.
 - `FONTES_DOS_DADOS.md`: origem e licença de cada dado e modelo.
+- `CONTEXTO.md`: contexto, regras, decisões e como testar (para quem for editar o material).
+- `requirements.txt` e `ferramentas/`: para rodar e testar fora do Colab.
 - `qr_curso.png`: QR code que abre esta página.

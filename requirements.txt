@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+pillow
+scipy
+scikit-learn
+opencv-python-headless<5
+transformers
+ultralytics
+lap
+jupyter
