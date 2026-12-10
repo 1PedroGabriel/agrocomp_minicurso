@@ -1,9 +1,11 @@
 # Fontes dos dados
 
-- `DSC00*.JPG`: fotos de drone sobre pastagem, OpenDroneMap odm_data_aukerman (https://github.com/OpenDroneMap/odm_data_aukerman), CC0. Nas fotos do problema 07 o tamanho foi reduzido para 800 px; o GPS e a data foram mantidos.
-- `DJI_00*.JPG`: fotos de drone de algodão recém-emergido, Feng et al., 2023 (https://github.com/AJFeng/Emergence_row_alignment), licença MIT. Reduzidas para 4000 px de largura.
-- `*.jpg` de folhas: base PlantVillage (Hughes & Salathé, 2015), https://github.com/spMohanty/PlantVillage-Dataset.
-- `s2_*.npz`, `s2_grajau_cor_natural.jpg` e `serie_ndvi_parte*.npz`: Sentinel-2 L2A, bloco 23MLP (Grajaú), Copernicus/ESA, via AWS Open Data. "Contains modified Copernicus Sentinel data 2025-2026".
+- `DSC00*.JPG`: fotos de drone sobre pastagem, OpenDroneMap odm_data_aukerman (https://github.com/OpenDroneMap/odm_data_aukerman), CC0.
+- (nos pacotes, sem uso nesta versão) `DJI_00*.JPG`: fotos de drone de algodão recém-emergido, Feng et al., 2023 (https://github.com/AJFeng/Emergence_row_alignment), licença MIT. Reduzidas para 4000 px de largura.
+- `folhas/tomate_*.jpg`, `batata_*.jpg` e `soja_sadia.jpg` (fotos de laboratório): base PlantVillage (Hughes & Salathé, 2015), https://github.com/spMohanty/PlantVillage-Dataset, CC BY-SA 3.0.
+- `folhas/campo_*.jpg` e `folhas/milho_*.jpg` (fotos de campo): PlantDoc (Singh et al., 2020), https://github.com/pratikkayal/PlantDoc-Dataset, CC BY 4.0. Reduzidas para no máximo 800 px.
+- `modelos/folhas_plantvillage/`: plantvillage-mobilenetv2 (https://huggingface.co/neghani/plantvillage-mobilenetv2), MobileNetV2 ajustada para 38 classes, Apache 2.0.
+- (nos pacotes; usado só em versões anteriores) `s2_*.npz`, `s2_grajau_cor_natural.jpg` e `serie_ndvi_parte*.npz`: Sentinel-2 L2A, bloco 23MLP (Grajaú), Copernicus/ESA, via AWS Open Data. "Contains modified Copernicus Sentinel data 2025-2026".
 - `agrovisao.py`: gráficos do minicurso (código próprio).
 - `vacas/*.JPG` e `vacas_gabarito.csv`: Annotated Cows in Aerial Images (https://zenodo.org/records/14219057), CC BY 4.0. Seis fotos reduzidas de 4000 para 2400 px; as caixas do CSV foram ajustadas à nova escala.
 - `modelos/gado_drone.pt`: cattle-detection-yolov8 (https://huggingface.co/nsagatov1/cattle-detection-yolov8), AGPL-3.0. `yolo26n.pt`: Ultralytics YOLO26n, AGPL-3.0.
