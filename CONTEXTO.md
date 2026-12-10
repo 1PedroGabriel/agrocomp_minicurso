@@ -63,16 +63,17 @@ O mini-projeto não perde tempo.
 - **Sem passos "Extra" (10/12).** A folha do campus virou o passo 6 da 2.2 (envio de foto opcional dentro da célula; sem foto, usa duas do pacote). O A4 e o B4 do mini-projeto saíram para caber no tempo.
 - **Curral mais rápido (10/12).** Saiu o teste com `conf=0.5`, e no passo 9 só se contam os dois vídeos que faltam. Medido em CPU: de cerca de 146 s para cerca de 108 s de espera. Reduzir o `imgsz` foi testado e descartado, porque muda as contagens (o brete_1 passaria de 9 para 10).
 - **Zips enxutos (10/12).** `dados_apresentacao` e `dados_praticas` só têm as 3 fotos usadas (de 35 MB e 29,5 MB para 0,7 MB e 1,1 MB). A rede do campus é o maior risco do dia.
+- **Uso do aluno (10/12 noite).** Sem "Executar tudo" (o Colab para no primeiro Seu incompleto): aviso no índice, no README e na Cola. O passo 2 da prática 2.3 tem esqueleto com `classes=[19]` (sem isso o modelo padrão conta todos os objetos). Os dois passos Pronto que dependem de um Seu (Parte 1 passo 6, 2.3 passo 3) dizem isso no texto. O QR abre direto as práticas no Colab. Os downloads da Preparação vão do GitHub para a máquina do Google, não pela rede do campus.
 
 ## 5. Árvore deste repositório
 
-- `README.md`: página que o QR abre. Tem o link do Colab, os passos para o aluno, a escada "quem faz a regra" e a tabela de seções com horários.
+- `README.md`: página do repositório. Tem o link do Colab, os passos para o aluno, a escada "quem faz a regra" e a tabela de seções com horários.
 - `CONTEXTO.md`: este arquivo.
 - `apresentacao.ipynb`: projetado pelo professor. Índice, Preparação, Funções, Parte 1 (seção 1) e Parte 2 (seções 2.1 a 2.4).
 - `praticas.ipynb`: prática da turma, com a mesma ordem; a Cola de Python fica no fim.
 - `FONTES_DOS_DADOS.md`: origem e licença de cada dado e modelo (inclui a citação do dataset do curral).
 - `requirements.txt`: bibliotecas para rodar fora do Colab (`opencv-python-headless<5`).
-- `qr_curso.png`: QR que abre a página do repositório.
+- `qr_curso.png`: QR que abre direto praticas.ipynb no Colab.
 - `pacotes/dados_apresentacao.zip`: `agrovisao.py` (gráficos longos) e as fotos de drone DSC00260, 290 e 304 (versões da apresentação).
 - `pacotes/dados_praticas.zip`: o mesmo, com as versões das fotos usadas nas práticas.
 - `pacotes/dados_folhas.zip`: rede MobileNetV2 (`dados/modelos/folhas_plantvillage`), fotos de folhas e `dados/milho_campo` (60 de treino e 22 de teste).
@@ -117,7 +118,7 @@ Refazer o plano B:
 Refazer o QR:
 ```
 pip install "qrcode[pil]"
-python -c "import qrcode; qrcode.make('https://github.com/1PedroGabriel/agrocomp_minicurso').save('qr_curso.png')"
+python -c "import qrcode; qrcode.make('https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/praticas.ipynb').save('qr_curso.png')"
 ```
 
 O que não pode quebrar:
