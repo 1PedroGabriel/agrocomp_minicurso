@@ -49,6 +49,6 @@ A IA cresce ao longo do dia:
 
 - `praticas.ipynb`: o notebook das práticas.
 - `apresentacao.ipynb`: o notebook que o professor projeta.
-- `pacotes/`: os dados e os modelos em zip, baixados pela célula de Preparação (e na seção 09). Tudo funciona sem depender de outros sites.
+- `pacotes/`: os dados e os modelos em zip, baixados pela célula de Preparação (e na seção 08). Tudo funciona sem depender de outros sites.
 - `FONTES_DOS_DADOS.md`: origem e licença de cada dado.
 - `qr_praticas.png`: o QR code das práticas.
