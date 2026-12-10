@@ -6,18 +6,15 @@ Aplicações práticas de IA e visão computacional na agropecuária, com Python
 
 ## Práticas (para a turma)
 
-| Parte | Abrir no Colab |
-| --- | --- |
-| Parte 1. A foto vira números | **[Práticas da Parte 1](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte1_processamento_de_imagens/praticas.ipynb)** |
-| Parte 2. IA e visão computacional | **[Práticas da Parte 2](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte2_ia_e_visao_computacional/praticas.ipynb)** |
+**[Abrir as práticas no Colab](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/praticas.ipynb)**: um notebook só, com a Parte 1 e a Parte 2 separadas por seções.
 
 1. Abra o link e entre com a sua conta Google (o Colab exige). Não precisa instalar nada.
 2. Na primeira célula que rodar, o Colab avisa que o notebook não foi criado pelo Google: clique em **Executar mesmo assim**.
 3. No Colab, vá em **Arquivo > Salvar uma cópia no Drive** e trabalhe na sua cópia.
 4. Rode as duas células do topo: **Preparação** (baixa os dados) e **Funções utilitárias**.
-5. Navegue pelas seções no sumário lateral do Colab (ícone de lista, à esquerda). Se a sessão cair (por exemplo, no almoço), rode as duas células do topo de novo.
+5. Navegue pelas seções no sumário lateral do Colab (ícone de lista, à esquerda). Se a sessão cair (por exemplo, no almoço), rode as duas células do topo de novo e depois a seção em que você está, desde o começo dela.
 
-Apresentações do professor: [Parte 1](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte1_processamento_de_imagens/apresentacao.ipynb) e [Parte 2](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte2_ia_e_visao_computacional/apresentacao.ipynb).
+Apresentação do professor: [abrir no Colab](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/apresentacao.ipynb).
 
 ## Como funciona
 
@@ -35,19 +32,19 @@ Ao longo do dia, a regra passa de nós para a máquina:
 
 ## Seções
 
-| Seção | Pergunta de campo |
-| --- | --- |
-| **Parte 1** | |
-| 1. A foto vira números (Python, matriz de pixels, ExG e limiar) | manter, vedar ou reformar o pasto? |
-| **Parte 2. IA e visão computacional** | |
-| 2.1 A turma ensina a máquina: mapa de manejo da pastagem (K-means e Random Forest) | onde manter, vedar e adubar ou ir olhar? |
-| 2.2 Doença na folha: a turma ensina uma rede neural | chamar o técnico ou não? |
-| 2.3 Detecção e contagem de bovinos com YOLO (foto de drone e vídeo do curral) | retirar animais? algum animal isolado? liberar o lote ou recontar? |
-| 2.4 Mini-projeto em duplas | colher o café? pulverizar só as manchas de daninha? |
+| Horário | Seção | Pergunta de campo |
+| --- | --- | --- |
+| | **Parte 1** | |
+| 08:10 | 1. A foto vira números (Python, matriz de pixels, ExG e limiar) | manter, vedar ou reformar o pasto? |
+| | **Parte 2. IA e visão computacional** | |
+| 09:25 | 2.1 A turma ensina a máquina: mapa de manejo da pastagem (K-means e Random Forest) | onde manter, vedar e adubar ou ir olhar? |
+| 10:35 | 2.2 Doença na folha: a turma ensina uma rede neural | chamar o técnico ou não? |
+| 13:30 | 2.3 Detecção e contagem de bovinos com YOLO (foto de drone e vídeo do curral) | retirar animais? algum animal isolado? liberar o lote ou recontar? |
+| 15:00 | 2.4 Mini-projeto em duplas | colher o café? pulverizar só as manchas de daninha? |
 
 ## Arquivos
 
-- `parte1_processamento_de_imagens/` e `parte2_ia_e_visao_computacional/`: em cada pasta, `praticas.ipynb` (turma) e `apresentacao.ipynb` (professor).
+- `praticas.ipynb` (turma) e `apresentacao.ipynb` (professor): cada um com a Parte 1 e a Parte 2, separadas por seções.
 - `pacotes/`: dados e modelos em zip, baixados pela célula de Preparação (e na seção 2.4). Tudo funciona sem login e sem chave de API.
 - `FONTES_DOS_DADOS.md`: origem e licença de cada dado e modelo.
 - `CONTEXTO.md`: contexto, regras, decisões e como testar (para quem for editar o material).
