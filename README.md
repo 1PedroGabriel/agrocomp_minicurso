@@ -20,7 +20,7 @@ Apresentações do professor: [Parte 1](https://colab.research.google.com/github
 
 ## Como funciona
 
-Cada problema segue o mesmo caminho: **imagem → informação → decisão**. O professor resolve o problema na apresentação e, em seguida, a turma faz a prática da mesma seção com outros dados, termina com uma atividade e responde uma pergunta sobre a decisão de campo.
+Cada problema segue o mesmo caminho: **imagem → informação → decisão**. O professor resolve o problema na apresentação e, em seguida, a turma faz a prática da mesma seção com outros dados. Em cada passo a turma muda algo (limiar, número de exemplos, confiança, tamanho da foto), observa o efeito e fecha com uma decisão de campo.
 
 Ao longo do dia, a regra passa de nós para a máquina:
 
@@ -29,8 +29,8 @@ Ao longo do dia, a regra passa de nós para a máquina:
 | Limiar | nós | 1.1 e 1.2 |
 | Otsu e K-means | o algoritmo escolhe o limiar ou agrupa os pixels, sem exemplos | 1.2 |
 | Random Forest | a máquina aprende com exemplos que a turma marca | 2.1 |
-| Rede neural pré-treinada | aprendeu com 54 mil fotos de folhas | 2.2 |
-| YOLO | rede neural que detecta objetos: bois, cerejas de café, plantas daninhas | 2.3 e 2.4 |
+| Rede neural pré-treinada + camada nova | aprendeu com 54 mil fotos de laboratório; a turma ensina a última camada com fotos de campo | 2.2 |
+| YOLO | rede neural que detecta objetos: bois, cerejas de café, plantas daninhas; na daninha, a caixa vira máscara da folha (segmentação) | 2.3 e 2.4 |
 
 ## Seções
 
@@ -42,7 +42,7 @@ Ao longo do dia, a regra passa de nós para a máquina:
 | 1.2 Cobertura verde da pastagem | manter, vedar ou reformar o pasto? |
 | **Parte 2. IA e visão computacional** | |
 | 2.1 A turma ensina a máquina: mapa de manejo da pastagem | onde manter, vedar e adubar ou ir olhar? |
-| 2.2 Doença na folha com uma rede neural pré-treinada | aplicar fungicida ou confirmar antes? |
+| 2.2 Doença na folha: a turma ensina uma rede neural | chamar o técnico ou não? |
 | 2.3 Detecção e contagem de bovinos com YOLO | retirar animais? algum animal isolado? |
 | 2.4 Mini-projeto em duplas | colher o café? pulverizar só as manchas de daninha? |
 

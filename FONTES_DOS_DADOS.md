@@ -4,6 +4,7 @@
 - (nos pacotes, sem uso nesta versão) `DJI_00*.JPG`: fotos de drone de algodão recém-emergido, Feng et al., 2023 (https://github.com/AJFeng/Emergence_row_alignment), licença MIT. Reduzidas para 4000 px de largura.
 - `folhas/tomate_*.jpg`, `batata_*.jpg` e `soja_sadia.jpg` (fotos de laboratório): base PlantVillage (Hughes & Salathé, 2015), https://github.com/spMohanty/PlantVillage-Dataset, CC BY-SA 3.0.
 - `folhas/campo_*.jpg` e `folhas/milho_*.jpg` (fotos de campo): PlantDoc (Singh et al., 2020), https://github.com/pratikkayal/PlantDoc-Dataset, CC BY 4.0. Reduzidas para no máximo 800 px.
+- `milho_campo/` (problema e prática 2.2): 60 fotos de treino (30 de ferrugem comum, 30 de helmintosporiose, da parte *train* do PlantDoc, sem duplicatas nem marca d'água de banco de imagens) e 22 de teste (parte *test*), reduzidas para no máximo 400 px. PlantDoc (Singh et al., 2020), CC BY 4.0. A lista com o arquivo de origem de cada foto está em `milho_campo_origem.txt`, no pacote dados_folhas.zip.
 - `modelos/folhas_plantvillage/`: plantvillage-mobilenetv2 (https://huggingface.co/neghani/plantvillage-mobilenetv2), MobileNetV2 ajustada para 38 classes, Apache 2.0.
 - (nos pacotes; usado só em versões anteriores) `s2_*.npz`, `s2_grajau_cor_natural.jpg` e `serie_ndvi_parte*.npz`: Sentinel-2 L2A, bloco 23MLP (Grajaú), Copernicus/ESA, via AWS Open Data. "Contains modified Copernicus Sentinel data 2025-2026".
 - `agrovisao.py`: gráficos do minicurso (código próprio).
