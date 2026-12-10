@@ -39,8 +39,9 @@ Ao longo do dia, a regra passa de nós para a máquina:
 | | **Parte 2. IA e visão computacional** | |
 | 09:25 | 2.1 Ensine a máquina: mapa de manejo da pastagem (K-means e Random Forest) | onde manter, vedar e adubar ou ir olhar? |
 | 10:35 | 2.2 Doença na folha: ensine uma rede neural | chamar o técnico ou não? |
-| 13:30 | 2.3 Detecção e contagem de bovinos com YOLO (foto de drone e vídeo do curral) | retirar animais? algum animal isolado? liberar o lote ou recontar? |
-| 15:00 | 2.4 Mini-projeto em duplas | colher o café? pulverizar só as manchas de daninha? |
+| 13:30 | 2.3 Detecção e contagem de bovinos com YOLO (foto de drone; vídeo do curral nos passos 7 a 9 da prática) | retirar animais? algum animal isolado? liberar o lote ou recontar? |
+| 15:00 | 2.4 Mini-projeto individual: café ou daninha | colher o café? pulverizar só as manchas de daninha? |
+| 16:15 | Apresentações: 4 ou 5 pessoas sorteadas, 3 min cada | |
 
 ## Arquivos
 

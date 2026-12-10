@@ -24,8 +24,8 @@ Atualizado em 10/12/2026. A estrutura está **congelada**: mude só o que o Pedr
 | 12:00 | Almoço | | |
 | 13:30 | **2.3** (75) | YOLO conta gado em foto de drone; vídeo do curral com ByteTrack e linha de contagem | lotação; animal isolado; liberar o lote ou recontar |
 | 14:45 | Pausa (15) | | |
-| 15:00 | **2.4** (75) | Mini-projeto em duplas: café (cerejas verdes) ou daninha (caixa YOLO vira máscara com ExG) | colher ou esperar; pulverizar tudo ou só as manchas |
-| 16:15 | Apresentações (30) | 4 ou 5 duplas sorteadas, 3 min cada | |
+| 15:00 | **2.4** (75) | Mini-projeto individual: café (cerejas verdes) ou daninha (caixa YOLO vira máscara com ExG) | colher ou esperar; pulverizar tudo ou só as manchas |
+| 16:15 | Apresentações (30) | 4 ou 5 pessoas sorteadas, 3 min cada | |
 | 16:45 | Fechamento (15) | | |
 
 Em cada bloco o professor mostra a apresentação e depois a turma faz a prática da mesma seção, com outros dados.
@@ -66,6 +66,9 @@ O mini-projeto não perde tempo.
 - **Zips enxutos (10/12).** `dados_apresentacao` e `dados_praticas` só têm as 3 fotos usadas (de 35 MB e 29,5 MB para 0,7 MB e 1,1 MB). A rede do campus é o maior risco do dia.
 - **Uso do aluno (10/12 noite).** Sem "Executar tudo" (o Colab para no primeiro Seu incompleto): aviso no índice, no README e na Cola. O passo 2 da prática 2.3 tem esqueleto com `classes=[19]` (sem isso o modelo padrão conta todos os objetos). Os dois passos Pronto que dependem de um Seu (Parte 1 passo 6, 2.3 passo 3) dizem isso no texto. O QR abre direto as práticas no Colab. Os downloads da Preparação vão do GitHub para a máquina do Google, não pela rede do campus.
 - **Auditoria 2 (10/12 noite).** `calcular_exg` é escrita pelo aluno na seção 1 (passo Seu) e repetida pronta na 2.1 e no B1 da 2.4, para cada seção rodar sozinha depois de uma queda de sessão; por isso não foi para Funções utilitárias. O pip mantém `opencv-python<5` e `opencv-python-headless<5` juntos de propósito: o Colab já traz os dois, e fixar só um deixaria o outro livre para trazer o OpenCV 5. O passo 9 da 2.3 tem uma célula pronta com `Video(..., embed=True)`. Nas células A2 e B2 da 2.4, o `...` cai num `round(...)` e falha na hora.
+- **2.3 e 2.4 (10/12 noite).** A 2.4 é individual (pedido do Pedro); às 16:15, 4 ou 5 pessoas sorteadas apresentam. Na 2.3, o modelo genérico (YOLO26n, COCO) não acha os bois de drone porque os vê como "bird" (testado nas 6 fotos, imgsz 640 a 1920, conf a partir de 0,01: 0 "cow" nas 4 fotos de rebanho); a apresentação mostra isso e os títulos dizem "modelo genérico (fotos do chão)" e "modelo ajustado com fotos de drone", não "novo contra antigo". O vídeo do curral é o passo 6 da apresentação e os passos 7 a 9 da prática, com linha própria no índice.
+- **Vídeo anotado do curral (10/12 noite, pedido do Pedro).** `contar_passagem(..., saida="x.mp4")` grava cada quadro com caixas, ID, linha e contador (custo medido: +1 s); `agrovisao.mostrar_video` converte para H.264 com ffmpeg (640 px, cerca de 2 a 4 MB) e toca com `Video(embed=True)` (sem embed o Colab não toca arquivo local). Apresentação: passo 6 da 2.3. Prática: passo 8 (brete_2) e passo 9 (o laço grava `*_contado.mp4`; a célula seguinte toca o brete_3).
+- **Random Forest da 2.1: números honestos (medido 10/12, notebook NÃO alterado, aguardando o Pedro).** Divisão aleatória de pixels: 94,1% (recall boa/fraca/solo 95/96/83); com `class_weight="balanced"`: 93,4% (95/92/94). Deixando um retângulo inteiro de cada classe fora do treino: 96%, 60% e 73% (média ~77%), porque pixels vizinhos no treino e no teste inflam o número. `atributos` já é float32 (38 MB), não float64.
 
 ## 5. Árvore deste repositório
 
