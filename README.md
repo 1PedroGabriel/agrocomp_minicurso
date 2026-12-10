@@ -11,10 +11,11 @@ Aplicações práticas de IA e visão computacional na agropecuária, com Python
 | Parte 1. A foto vira números | **[Práticas da Parte 1](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte1_processamento_de_imagens/praticas.ipynb)** |
 | Parte 2. IA e visão computacional | **[Práticas da Parte 2](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte2_ia_e_visao_computacional/praticas.ipynb)** |
 
-1. Abra o link. Não precisa instalar nada.
-2. No Colab, vá em **Arquivo > Salvar uma cópia no Drive** e trabalhe na sua cópia.
-3. Rode as duas células do topo: **Preparação** (baixa os dados) e **Funções utilitárias**.
-4. Navegue pelas seções no sumário lateral do Colab (ícone de lista, à esquerda).
+1. Abra o link e entre com a sua conta Google (o Colab exige). Não precisa instalar nada.
+2. Na primeira célula que rodar, o Colab avisa que o notebook não foi criado pelo Google: clique em **Executar mesmo assim**.
+3. No Colab, vá em **Arquivo > Salvar uma cópia no Drive** e trabalhe na sua cópia.
+4. Rode as duas células do topo: **Preparação** (baixa os dados) e **Funções utilitárias**.
+5. Navegue pelas seções no sumário lateral do Colab (ícone de lista, à esquerda). Se a sessão cair (por exemplo, no almoço), rode as duas células do topo de novo.
 
 Apresentações do professor: [Parte 1](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte1_processamento_de_imagens/apresentacao.ipynb) e [Parte 2](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte2_ia_e_visao_computacional/apresentacao.ipynb).
 
