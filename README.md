@@ -32,6 +32,7 @@ A IA cresce ao longo do dia:
 
 | Seção | Pergunta |
 | --- | --- |
+| 00. Python e os pacotes do dia | quantos animais tirar de cada piquete? |
 | 01. Imagem como matriz | quanto da foto é vegetação? |
 | 02. Cobertura verde da pastagem | manter, vedar ou reformar o pasto? |
 | 03. Mapa de manejo da pastagem | onde está cada zona de manejo? |
