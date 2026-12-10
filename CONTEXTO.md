@@ -64,6 +64,7 @@ O mini-projeto não perde tempo.
 - **Curral mais rápido (10/12).** Saiu o teste com `conf=0.5`, e no passo 9 só se contam os dois vídeos que faltam. Medido em CPU: de cerca de 146 s para cerca de 108 s de espera. Reduzir o `imgsz` foi testado e descartado, porque muda as contagens (o brete_1 passaria de 9 para 10).
 - **Zips enxutos (10/12).** `dados_apresentacao` e `dados_praticas` só têm as 3 fotos usadas (de 35 MB e 29,5 MB para 0,7 MB e 1,1 MB). A rede do campus é o maior risco do dia.
 - **Uso do aluno (10/12 noite).** Sem "Executar tudo" (o Colab para no primeiro Seu incompleto): aviso no índice, no README e na Cola. O passo 2 da prática 2.3 tem esqueleto com `classes=[19]` (sem isso o modelo padrão conta todos os objetos). Os dois passos Pronto que dependem de um Seu (Parte 1 passo 6, 2.3 passo 3) dizem isso no texto. O QR abre direto as práticas no Colab. Os downloads da Preparação vão do GitHub para a máquina do Google, não pela rede do campus.
+- **Auditoria 2 (10/12 noite).** `calcular_exg` é escrita pelo aluno na seção 1 (passo Seu) e repetida pronta na 2.1 e no B1 da 2.4, para cada seção rodar sozinha depois de uma queda de sessão; por isso não foi para Funções utilitárias. O pip mantém `opencv-python<5` e `opencv-python-headless<5` juntos de propósito: o Colab já traz os dois, e fixar só um deixaria o outro livre para trazer o OpenCV 5. O passo 9 da 2.3 tem uma célula pronta com `Video(..., embed=True)`. Nas células A2 e B2 da 2.4, o `...` cai num `round(...)` e falha na hora.
 
 ## 5. Árvore deste repositório
 
@@ -77,9 +78,9 @@ O mini-projeto não perde tempo.
 - `pacotes/dados_apresentacao.zip`: `agrovisao.py` (gráficos longos) e as fotos de drone DSC00260, 290 e 304 (versões da apresentação).
 - `pacotes/dados_praticas.zip`: o mesmo, com as versões das fotos usadas nas práticas.
 - `pacotes/dados_folhas.zip`: rede MobileNetV2 (`dados/modelos/folhas_plantvillage`), fotos de folhas e `dados/milho_campo` (60 de treino e 22 de teste).
-- `pacotes/dados_yolo.zip`: `gado_drone.pt` e fotos de vacas vistas de drone, com o gabarito de contagem.
+- `pacotes/dados_yolo.zip`: `gado_drone.pt`, `yolo26n.pt` (modelo padrão, usado na 2.3 e no curral) e fotos de vacas vistas de drone, com o gabarito de contagem.
 - `pacotes/dados_curral.zip`: `dados/curral/brete_1..3.mp4`.
-- `pacotes/dados_09.zip`: modelos e fotos do café e da daninha (2.4), cerca de 55 MB.
+- `pacotes/dados_09.zip`: modelos e fotos do café e da daninha (2.4), 52 MB.
 - `ferramentas/rodar_notebook.py`: executa um notebook do zero em CPU, pulando as linhas de `pip`, `wget`, `unzip` e `ls`, e lista os erros.
 - `ferramentas/reduzir_imagens_saida.py`: converte para JPEG as imagens de saída de um notebook executado, para o HTML do plano B ficar leve.
 - `ferramentas/figuras.py`: gera as figuras dos textos (escadas, pixel, K-means, floresta, rede, YOLO). Usa caminhos de `/tmp`: ajuste antes de rodar.
@@ -129,7 +130,7 @@ O que não pode quebrar:
 ## 8. Pendências e o que não foi testado
 
 - **Nunca rodou no Colab real** com estes links (só em CPU local, com as mesmas bibliotecas). Testar na sexta, logado, e cronometrar a Preparação.
-- **Rede do campus:** cada aluno baixa cerca de 100 MB (uma vez só, na Preparação, e o `dados_09.zip` na 2.4), e o maior arquivo é o `dados_09.zip` (55 MB, quase todo o modelo do café). Testar no laboratório.
+- **Rede do campus:** cada aluno baixa cerca de 95 MB (42 MB na Preparação e 52 MB do `dados_09.zip` na 2.4), mas o download vai do GitHub direto para a máquina do Google: a rede do campus só carrega a página do Colab e o envio de foto da 2.2. Testar no laboratório.
 - Os tempos em sala são estimativas.
 - O envio de foto da 2.2 (`files.upload()`) e o botão Cancelar não foram testados no Colab real.
 - O tempo da Preparação no Colab (pip do YOLO e downloads) não foi medido; aqui, baixar e descompactar os 4 zips leva poucos segundos, e o pip do YOLO costuma levar cerca de 1 minuto no Colab.

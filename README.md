@@ -9,9 +9,9 @@ Aplicações práticas de IA e visão computacional na agropecuária, com Python
 **[Abrir as práticas no Colab](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/praticas.ipynb)**: um notebook só, com a Parte 1 e a Parte 2 separadas por seções.
 
 1. Abra o link e entre com a sua conta Google (o Colab exige). Não precisa instalar nada.
-2. Na primeira célula que rodar, o Colab avisa que o notebook não foi criado pelo Google: clique em **Executar mesmo assim**.
-3. No Colab, vá em **Arquivo > Salvar uma cópia no Drive** e trabalhe na sua cópia.
-4. Rode as duas células do topo: **Preparação** (baixa os dados) e **Funções utilitárias**. Depois, rode célula por célula. **Não use Executar tudo:** o Colab para no primeiro passo Seu ainda incompleto e não roda o resto.
+2. No Colab, vá em **Arquivo > Salvar uma cópia no Drive** e trabalhe na sua cópia.
+3. Rode as duas células do topo: **Preparação** (baixa os dados) e **Funções utilitárias**. Se o Colab avisar que o notebook não foi criado pelo Google, clique em **Executar mesmo assim**.
+4. Rode célula por célula. **Não use Executar tudo:** o Colab para no primeiro passo Seu ainda incompleto e não roda o resto.
 5. Navegue pelas seções no sumário lateral do Colab (ícone de lista, à esquerda). Se a sessão cair (por exemplo, no almoço), rode as duas células do topo de novo e depois a seção em que você está, desde o começo dela.
 
 Apresentação (demonstração de cada seção): [abrir no Colab](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/apresentacao.ipynb).
