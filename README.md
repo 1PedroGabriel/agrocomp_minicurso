@@ -8,7 +8,7 @@ Aplicações práticas de IA e visão computacional na agropecuária, com Python
 
 | Parte | Abrir no Colab |
 | --- | --- |
-| Parte 1. Processamento de imagens (com um pouco de IA) | **[Práticas da Parte 1](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte1_processamento_de_imagens/praticas.ipynb)** |
+| Parte 1. A foto vira números | **[Práticas da Parte 1](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte1_processamento_de_imagens/praticas.ipynb)** |
 | Parte 2. IA e visão computacional | **[Práticas da Parte 2](https://colab.research.google.com/github/1PedroGabriel/agrocomp_minicurso/blob/main/parte2_ia_e_visao_computacional/praticas.ipynb)** |
 
 1. Abra o link. Não precisa instalar nada.
@@ -26,8 +26,8 @@ Ao longo do dia, a regra passa de nós para a máquina:
 
 | Etapa | Quem faz a regra | Onde |
 | --- | --- | --- |
-| Limiar | nós | 1.1 e 1.2 |
-| Otsu e K-means | o algoritmo escolhe o limiar ou agrupa os pixels, sem exemplos | 1.2 |
+| Limiar | nós | Parte 1 |
+| K-means | a máquina agrupa os pixels sozinha, sem exemplos | 2.1 |
 | Random Forest | a máquina aprende com exemplos que a turma marca | 2.1 |
 | Rede neural pré-treinada + camada nova | aprendeu com 54 mil fotos de laboratório; a turma ensina a última camada com fotos de campo | 2.2 |
 | YOLO | rede neural que detecta objetos: bois, cerejas de café, plantas daninhas; na daninha, a caixa vira máscara da folha (segmentação) | 2.3 e 2.4 |
@@ -36,12 +36,10 @@ Ao longo do dia, a regra passa de nós para a máquina:
 
 | Seção | Pergunta de campo |
 | --- | --- |
-| **Parte 1. Processamento de imagens (com um pouco de IA)** | |
-| 00. Python e os pacotes do dia | quantos animais tirar de cada piquete? |
-| 1.1 Imagem como matriz | quanto da foto é vegetação? |
-| 1.2 Cobertura verde da pastagem | manter, vedar ou reformar o pasto? |
+| **Parte 1** | |
+| 1. A foto vira números (Python, matriz de pixels, ExG e limiar) | manter, vedar ou reformar o pasto? |
 | **Parte 2. IA e visão computacional** | |
-| 2.1 A turma ensina a máquina: mapa de manejo da pastagem | onde manter, vedar e adubar ou ir olhar? |
+| 2.1 A turma ensina a máquina: mapa de manejo da pastagem (K-means e Random Forest) | onde manter, vedar e adubar ou ir olhar? |
 | 2.2 Doença na folha: a turma ensina uma rede neural | chamar o técnico ou não? |
 | 2.3 Detecção e contagem de bovinos com YOLO (foto de drone e vídeo do curral) | retirar animais? algum animal isolado? liberar o lote ou recontar? |
 | 2.4 Mini-projeto em duplas | colher o café? pulverizar só as manchas de daninha? |
