@@ -49,7 +49,7 @@ O mini-projeto não perde tempo.
 - Toda célula "Pronto" das práticas tem um **Mude e observe**: o aluno muda algo e vê o efeito. As células "Seu" vêm vazias, com uma dica.
 - Os notebooks só têm conteúdo para o aluno: nada de falas ou notas do instrutor, `#@param` ou `#@title`.
 - São dois notebooks na raiz, `apresentacao.ipynb` e `praticas.ipynb`, cada um com a Parte 1 e a Parte 2 separadas por seções (cabeçalhos H1). Cada um começa com um índice com horários, depois uma única **Preparação** (o `pip` do YOLO com `opencv<5` e os downloads, feitos uma vez só) e depois **Funções utilitárias**. A 2.4 baixa o próprio pacote (`dados_09.zip`).
-- Os downloads usam `[ -f x.zip ] || wget ...`: com o zip já na pasta (plano B), não baixa de novo.
+- A Preparação confere a integridade de cada ZIP com `unzip -tq`. Um ZIP completo na pasta é descompactado sem download (plano B). Um pacote ausente ou incompleto é baixado para uma pasta temporária, conferido e só então movido para o nome definitivo. A 2.4 usa a mesma função para `dados_09.zip`.
 - As células "Seu" mais longas vêm com o esqueleto pronto e a linha central marcada com `SEU` (2.3 passo 6, 2.4 A2 e B2).
 - Testar sempre com `opencv<5` e em CPU. O plano B offline é obrigatório.
 - As figuras dos textos ficam embutidas no markdown como `data:image/png;base64`, para funcionar offline. As equações são LaTeX.
@@ -72,6 +72,8 @@ O mini-projeto não perde tempo.
 - **Vídeo anotado do curral (10/12 noite, pedido do Pedro).** `contar_passagem(..., saida="x.mp4")` grava cada quadro com caixas, ID, linha e contador (custo medido: +1 s); `agrovisao.mostrar_video` converte para H.264 com ffmpeg (640 px, cerca de 2 a 4 MB) e toca com `Video(embed=True)` (sem embed o Colab não toca arquivo local). Apresentação: passo 6 da 2.3. Prática: passo 8 (brete_2) e passo 9 (o laço grava `*_contado.mp4`; a célula seguinte toca o brete_3).
 - **Random Forest da 2.1: teste honesto (decisão do Pedro, 11/12).** Mantido o exercício; um passo novo deixa um retângulo de cada classe fora do treino (apresentação: 96%, 60% e 73%; gabarito da prática: 59% e 59%). `class_weight="balanced"` não entrou: no teste honesto quase não muda a acurácia (73,1% → 72,7%). Medição original: Divisão aleatória de pixels: 94,1% (recall boa/fraca/solo 95/96/83); com `class_weight="balanced"`: 93,4% (95/92/94). Deixando um retângulo inteiro de cada classe fora do treino: 96%, 60% e 73% (média ~77%), porque pixels vizinhos no treino e no teste inflam o número. `atributos` já é float32 (38 MB), não float64.
 - **Prática 2.1 com atributos prontos (11/12, aprovado pelo Pedro).** A célula de ExG, textura e `atributos` vem pronta ("rode sem alterar"), logo depois dos retângulos. O aluno escolhe os retângulos, treina, lê a matriz e o mapa.
+- **Prática 2.1 com treino e mapas prontos (11/12).** O exercício pede pelo menos dois retângulos separados por classe. Uma célula confere as coordenadas e a ausência de sobreposição, treina os modelos de cinco e três classes e mostra os dois mapas e a matriz do modelo de cinco classes. O teste com retângulos reservados usa sempre as cinco classes. A decisão vem da comparação do mesmo trecho da estrada nos dois mapas.
+- **Revisão final dos notebooks (11/12).** Na 2.2, a apresentação compara a rede original com 38 classes, a rede original limitada às duas doenças e a camada nova nas mesmas 22 fotos. A dica da prática indica as duas substituições de `campo` por `milho`. Na 2.3, o YOLO26n genérico e o YOLOv8n de drone diferem em versão e treino, a prática conserva a resolução ao escolher o limiar e refazer a lotação, e o trecho do curral importa o YOLO para iniciar direto pelo vídeo. A decisão sobre os lotes usa `pulo=1`. A 2.4 usa a escala de 0 a 100 para o percentual do café. Os sumários listam as atividades e apresentações.
 
 ## 5. Árvore deste repositório
 
@@ -113,7 +115,7 @@ mkdir teste && cd teste
 for z in dados_praticas dados_folhas dados_yolo dados_curral dados_09; do unzip -qo ../pacotes/$z.zip; done
 python ../ferramentas/rodar_notebook.py ../praticas.ipynb saida.ipynb .
 ```
-Na versão do aluno, os erros esperados são os das células "Seu" ainda não feitas: `exg` (seção 1), `conf_coco` (2.3) e `ellipsis` (2.3, passo 6). Tempos medidos em CPU em 10/12, com opencv 4.14: apresentação cerca de 1 min, prática cerca de 1 min e gabarito de 2,5 min. Para a apresentação, use `dados_apresentacao` no lugar de `dados_praticas`.
+Na versão do aluno, os erros esperados são os dos passos "Seu" ainda não feitos ou das células que dependem deles: `exg` (seção 1), `ellipsis` e `conf_boi` (2.3), e `ellipsis` (2.4, A2 e B2). Na 2.1, o treino e o teste mostram um aviso enquanto `exemplos` estiver em branco. Tempos medidos em CPU em 10/12, com opencv 4.14: apresentação cerca de 1 min, prática cerca de 1 min e gabarito de 2,5 min. Para a apresentação, use `dados_apresentacao` no lugar de `dados_praticas`.
 
 Refazer um zip: descompacte o atual, troque os arquivos e rode `zip -qrX dados_praticas.zip agrovisao.py dados` (o zip precisa ter `dados/...` na raiz). Faça o commit em `pacotes/`. Os nomes dos zips não podem mudar.
 
