@@ -81,6 +81,7 @@ O mini-projeto não perde tempo.
 - `CONTEXTO.md`: este arquivo.
 - `apresentacao.ipynb`: projetado pelo professor. Índice, Preparação, Funções, Parte 1 (seção 1) e Parte 2 (seções 2.1 a 2.4).
 - `praticas.ipynb`: prática da turma, com a mesma ordem; a Cola de Python fica no fim.
+- `praticas_gabarito.ipynb`: cópia resolvida da prática, com respostas comentadas e os dois temas do mini-projeto, publicada a pedido do Pedro.
 - `FONTES_DOS_DADOS.md`: origem e licença de cada dado e modelo (inclui a citação do dataset do curral).
 - `requirements.txt`: bibliotecas para rodar fora do Colab (`opencv-python-headless<5`).
 - `qr_curso.png`: QR que abre direto praticas.ipynb no Colab.
@@ -95,11 +96,10 @@ O mini-projeto não perde tempo.
 - `ferramentas/figuras.py`: gera as figuras dos textos (escadas, pixel, K-means, floresta, rede, YOLO). Usa caminhos de `/tmp`: ajuste antes de rodar.
 - `ferramentas/montar_milho_campo.py`: como o `milho_campo` foi montado a partir do PlantDoc (remove duplicatas por similaridade).
 
-## 6. O que fica fora deste repositório (de propósito)
+## 6. Gabarito e materiais que ficam fora do repositório
 
-O repositório é público e os alunos o abrem. Por isso, até o fim do minicurso, ficam fora:
+O repositório é público. A prática para preencher continua em `praticas.ipynb`, que é o arquivo aberto pelo QR. O Pedro pediu a publicação do gabarito em `praticas_gabarito.ipynb` como arquivo separado. Ficam fora:
 
-- **Gabarito:** `praticas_gabarito.ipynb` (Parte 1 e Parte 2), com código e respostas. Fica na pasta do projeto do Pedro (`minicurso/vigente/`) e no pendrive.
 - **Notebooks executados do plano B** (`plano_b_pendrive/1_projetar_sem_internet/`, em HTML e ipynb): contêm os gabaritos.
 - **Roteiro e notas do instrutor:** documento "Material de estudo do apresentador", com falas, perguntas para a turma, respostas e ordem de corte.
 - **Slides:** artefato "Ensinando Máquinas a Enxergar o Campo: como funciona o minicurso", com capa, método, agenda e QR.
@@ -144,5 +144,5 @@ O que não pode quebrar:
 - O envio de foto da 2.2 (`files.upload()`) e o botão Cancelar não foram testados no Colab real.
 - O tempo da Preparação no Colab (pip do YOLO e downloads) não foi medido; aqui, baixar e descompactar os 4 zips leva poucos segundos, e o pip do YOLO costuma levar cerca de 1 minuto no Colab.
 - Os testes usaram `ferramentas/rodar_notebook.py`.
-- Material pós-curso: ainda não existe. A ideia é publicar os gabaritos depois das 17h do dia 12 e acrescentar ao README uma seção "Depois do minicurso".
+- Material pós-curso: o gabarito já está no repositório a pedido do Pedro. A seção "Depois do minicurso" do README ainda é uma ideia.
 - Lista de presença e certificado: são da organização do evento (SIGAA).
