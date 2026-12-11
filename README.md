@@ -24,7 +24,7 @@ Ao longo do dia, a regra passa de nós para a máquina:
 
 | Etapa | Quem faz a regra | Onde |
 | --- | --- | --- |
-| Limiar | nós | Parte 1 |
+| Limiar | Usuário| Parte 1 |
 | K-means | a máquina agrupa os pixels sozinha, sem exemplos | 2.1 |
 | Random Forest | a máquina aprende com exemplos que você marca | 2.1 |
 | Rede neural pré-treinada + camada nova | aprendeu com 54 mil fotos de laboratório; você treina a última camada com fotos de campo | 2.2 |
