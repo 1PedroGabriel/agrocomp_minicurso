@@ -35,6 +35,8 @@ Se atrasar, corte nesta ordem:
 2. o passo 5 da prática 2.2 (limiar);
 3. o animal isolado na 2.3.
 
+Se a **tarde** atrasar, o primeiro corte planejado é o animal isolado da 2.3 (apresentação: rodar o passo 5 e só comentar; prática: pular o passo 5 e seguir para o vídeo do curral). No notebook não há marcação de opcional.
+
 O mini-projeto não perde tempo.
 
 ## 3. Regras de conteúdo e de código
@@ -69,6 +71,7 @@ O mini-projeto não perde tempo.
 - **2.3 e 2.4 (10/12 noite).** A 2.4 é individual (pedido do Pedro); às 16:15, 4 ou 5 pessoas sorteadas apresentam. Na 2.3, o modelo genérico (YOLO26n, COCO) não acha os bois de drone porque os vê como "bird" (testado nas 6 fotos, imgsz 640 a 1920, conf a partir de 0,01: 0 "cow" nas 4 fotos de rebanho); a apresentação mostra isso e os títulos dizem "modelo genérico (fotos do chão)" e "modelo ajustado com fotos de drone", não "novo contra antigo". O vídeo do curral é o passo 6 da apresentação e os passos 7 a 9 da prática, com linha própria no índice.
 - **Vídeo anotado do curral (10/12 noite, pedido do Pedro).** `contar_passagem(..., saida="x.mp4")` grava cada quadro com caixas, ID, linha e contador (custo medido: +1 s); `agrovisao.mostrar_video` converte para H.264 com ffmpeg (640 px, cerca de 2 a 4 MB) e toca com `Video(embed=True)` (sem embed o Colab não toca arquivo local). Apresentação: passo 6 da 2.3. Prática: passo 8 (brete_2) e passo 9 (o laço grava `*_contado.mp4`; a célula seguinte toca o brete_3).
 - **Random Forest da 2.1: teste honesto (decisão do Pedro, 11/12).** Mantido o exercício; um passo novo deixa um retângulo de cada classe fora do treino (apresentação: 96%, 60% e 73%; gabarito da prática: 59% e 59%). `class_weight="balanced"` não entrou: no teste honesto quase não muda a acurácia (73,1% → 72,7%). Medição original: Divisão aleatória de pixels: 94,1% (recall boa/fraca/solo 95/96/83); com `class_weight="balanced"`: 93,4% (95/92/94). Deixando um retângulo inteiro de cada classe fora do treino: 96%, 60% e 73% (média ~77%), porque pixels vizinhos no treino e no teste inflam o número. `atributos` já é float32 (38 MB), não float64.
+- **Prática 2.1 com atributos prontos (11/12, aprovado pelo Pedro).** A célula de ExG, textura e `atributos` vem pronta ("rode sem alterar"), logo depois dos retângulos. O aluno escolhe os retângulos, treina, lê a matriz e o mapa.
 
 ## 5. Árvore deste repositório
 
