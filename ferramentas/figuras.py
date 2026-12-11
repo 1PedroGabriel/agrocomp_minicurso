@@ -53,7 +53,7 @@ f=img.astype(np.float32); s=f.sum(2,keepdims=True)+1e-6; px=(f/s).reshape(-1,3)
 rng=np.random.default_rng(0); amostra=px[rng.choice(len(px),3000,replace=False)]
 km=KMeans(3,n_init=4,random_state=0).fit(px[rng.choice(len(px),20000,replace=False)])
 lab=km.predict(amostra); ordem=np.argsort(2*km.cluster_centers_[:,1]-km.cluster_centers_[:,0]-km.cluster_centers_[:,2])
-nomes={ordem[0]:"solo e trilha",ordem[1]:"capim ralo",ordem[2]:"capim vigoroso"}; cores={ordem[0]:"#8d6e63",ordem[1]:"#c0ca33",ordem[2]:VERDE}
+nomes={ordem[0]:"solo e trilha",ordem[1]:"capim ralo",ordem[2]:"capim mais verde"}; cores={ordem[0]:"#8d6e63",ordem[1]:"#c0ca33",ordem[2]:VERDE}
 fig,ax=plt.subplots(figsize=(6.5,4.6))
 for k in range(3):
     m=lab==k; ax.scatter(amostra[m,0],amostra[m,1],s=6,alpha=.45,color=cores[k],label=nomes[k])
@@ -63,21 +63,33 @@ ax.set_title("cada ponto é um pixel; X = centro do grupo")
 fig.savefig(O+"kmeans.png",dpi=72,bbox_inches="tight"); plt.close(fig)
 
 # 4. Random Forest por pixel
-fig,ax=plt.subplots(figsize=(12.5,4)); ax.set_xlim(0,12.5); ax.set_ylim(0,4); ax.axis("off")
-caixa(ax,0.1,1.4,1.8,1.2,"1 pixel",CINZA)
-caixa(ax,2.4,0.7,2.2,2.6,"R = 92\nG = 131\nB = 70\nExG = 0,22\ntextura = 0,03",AZUL,fs=11)
-ax.text(3.5,0.45,"5 atributos",ha="center",fontsize=10,color=CINZA)
-seta(ax,1.95,2.0,2.35,2.0)
-arv=[("ExG > 0,18?","textura < 0,04?","boa"),("G > 120?","ExG > 0,10?","boa"),("textura > 0,06?","R > 140?","fraca")]
-for i,(q1,q2,v) in enumerate(arv):
-    y=3.0-i*1.25
-    caixa(ax,5.2,y,2.0,0.75,q1,"#6d8f6e",fs=10); caixa(ax,7.5,y,2.0,0.75,q2,"#6d8f6e",fs=10)
-    seta(ax,4.65,2.0,5.15,y+0.37); seta(ax,7.22,y+0.37,7.48,y+0.37)
-    ax.text(9.65,y+0.37,f"→ {v}",va="center",fontsize=11,color=VERDE if v=="boa" else LARANJA,weight="bold")
-    seta(ax,10.55,y+0.37,10.85,2.0)
-ax.text(7.35,3.88,"50 árvores, cada uma treinada com um sorteio dos exemplos",ha="center",fontsize=10,color=CINZA)
-caixa(ax,10.9,1.4,1.55,1.2,"voto:\nboa",VERDE)
-fig.savefig(O+"floresta.png",dpi=72,bbox_inches="tight"); plt.close(fig)
+fig, ax = plt.subplots(figsize=(11, 4))
+ax.set_xlim(0, 11)
+ax.set_ylim(0, 4)
+ax.axis("off")
+caixa(ax, 0.1, 0.8, 2.1, 2.4, "R = 92\nG = 131\nB = 70\nExG = 0,34\ntextura = 0,03", AZUL)
+ax.text(1.15, 3.5, "Um pixel", ha="center", weight="bold")
+ax.text(5.5, 3.5, "Probabilidades por classe", ha="center", weight="bold")
+ax.text(9.45, 3.5, "Resultado", ha="center", weight="bold")
+
+# Exemplo com três árvores para mostrar a média de cada coluna.
+probabilidades = np.array([[0.9, 0.1, 0], [0.7, 0.2, 0.1], [0.2, 0.6, 0.2]])
+for x, classe in zip([5.0, 6.25, 7.5], ["Boa", "Fraca", "Solo"]):
+    ax.text(x, 2.94, classe, ha="center", color=CINZA)
+for i, linha in enumerate(probabilidades, start=1):
+    y = 2.95 - 0.55 * i
+    ax.text(3.65, y, f"Árvore {i}", ha="center", va="center")
+    for x, valor in zip([5.0, 6.25, 7.5], linha):
+        ax.text(x, y, f"{valor:.0%}", ha="center", va="center")
+caixa(ax, 2.92, 0.35, 5.14, 0.6, "", "#e2efe3")
+ax.text(3.65, 0.65, "Média", ha="center", va="center", weight="bold")
+for x, media in zip([5.0, 6.25, 7.5], probabilidades.mean(axis=0)):
+    ax.text(x, 0.65, f"{media:.0%}", ha="center", va="center", weight="bold")
+seta(ax, 2.25, 2, 2.9, 2)
+seta(ax, 8.1, 0.65, 8.6, 1.4)
+caixa(ax, 8.55, 1.4, 1.8, 1.25, "Vegetação\nboa\n60%", VERDE)
+fig.savefig(O + "floresta.png", dpi=130, bbox_inches="tight")
+plt.close(fig)
 
 # 5. CNN e transfer learning
 fig,ax=plt.subplots(figsize=(13,5.4)); ax.set_xlim(0,13); ax.set_ylim(-0.3,5.4); ax.axis("off")
