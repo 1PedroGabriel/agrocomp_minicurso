@@ -86,7 +86,7 @@ O mini-projeto não perde tempo.
 - `praticas_gabarito.ipynb`: cópia resolvida da prática, com respostas comentadas e os dois temas do mini-projeto, publicada a pedido do Pedro.
 - `FONTES_DOS_DADOS.md`: origem e licença de cada dado e modelo (inclui a citação do dataset do curral).
 - `requirements.txt`: bibliotecas para rodar fora do Colab (`opencv-python-headless<5`).
-- `qr_curso.png`: QR que abre direto praticas.ipynb no Colab.
+- `qr_curso.png`: QR que abre direto `praticas.ipynb` no Colab. A abertura da apresentação incorpora a mesma imagem em base64 e traz o link clicável.
 - `pacotes/dados_apresentacao.zip`: `agrovisao.py` (gráficos longos) e as fotos de drone DSC00260, 290 e 304 (versões da apresentação).
 - `pacotes/dados_praticas.zip`: o mesmo, com as versões das fotos usadas nas práticas.
 - `pacotes/dados_folhas.zip`: rede MobileNetV2 (`dados/modelos/folhas_plantvillage`), fotos de folhas e `dados/milho_campo` (60 de treino e 22 de teste).
