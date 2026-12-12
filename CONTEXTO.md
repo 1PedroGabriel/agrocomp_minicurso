@@ -63,7 +63,7 @@ O mini-projeto não perde tempo.
 - **Curral na 2.3.** O vídeo dá a contagem por rastreamento: contar IDs daria 17 para 9 bois, e contar quem cruza a linha dá 9. A decisão é liberar o lote ou recontar.
 - **Segmentação na 2.4B.** Pela caixa, a daninha ocupa 32% e a regra manda área total (20 L). Pela folha (ExG > 0,1 dentro da caixa), ocupa 20%, e a aplicação localizada gasta 4,0 L.
 - **Partes 1 e 2 juntas em cada notebook (10/12, pedido do Pedro).** Parte 1 e Parte 2 ficam no mesmo `apresentacao.ipynb` e no mesmo `praticas.ipynb`, sem trocar de notebook no meio do dia. As pastas `parte1_...` e `parte2_...` saíram do repositório (estão no histórico do git). Na apresentação, `calcular_exg` é definida uma vez (seção 1, passo 5). Na prática, a 2.1 traz uma cópia pronta, porque a da seção 1 é escrita pelo aluno e pode estar incompleta.
-- **Sem passos "Extra" (10/12).** A folha do campus virou o passo 6 da 2.2 (envio de foto opcional dentro da célula; sem foto, usa duas do pacote). O A4 e o B4 do mini-projeto saíram para caber no tempo.
+- **Sem passos "Extra" (10/12).** O passo 6 da 2.2 usa as fotos de soja sadia e tomate com septoriose de dados_folhas.zip. Troque o índice da foto para comparar os erros da rede original no computador. O A4 e o B4 do mini-projeto saíram para caber no tempo.
 - **Curral mais rápido (10/12).** Saiu o teste com `conf=0.5`, e no passo 9 só se contam os dois vídeos que faltam. Medido em CPU: de cerca de 146 s para cerca de 108 s de espera. Reduzir o `imgsz` foi testado e descartado, porque muda as contagens (o brete_1 passaria de 9 para 10).
 - **Zips enxutos (10/12).** `dados_apresentacao` e `dados_praticas` só têm as 3 fotos usadas (de 35 MB e 29,5 MB para 0,7 MB e 1,1 MB). A rede do campus é o maior risco do dia.
 - **Uso do aluno (10/12 noite).** Sem "Executar tudo" (o Colab para no primeiro Seu incompleto): aviso no índice, no README e na Cola. O passo 2 da prática 2.3 tem esqueleto com `classes=[19]` (sem isso o modelo padrão conta todos os objetos). Os dois passos Pronto que dependem de um Seu (Parte 1 passo 6, 2.3 passo 3) dizem isso no texto. O QR abre direto as práticas no Colab. Os downloads da Preparação vão do GitHub para a máquina do Google, não pela rede do campus.
@@ -140,9 +140,8 @@ O que não pode quebrar:
 ## 8. Pendências e o que não foi testado
 
 - **Nunca rodou no Colab real** com estes links (só em CPU local, com as mesmas bibliotecas). Testar na sexta, logado, e cronometrar a Preparação.
-- **Rede do campus:** cada aluno baixa cerca de 95 MB (42 MB na Preparação e 52 MB do `dados_09.zip` na 2.4), mas o download vai do GitHub direto para a máquina do Google: a rede do campus só carrega a página do Colab e o envio de foto da 2.2. Testar no laboratório.
+- **Rede do campus:** cada aluno baixa cerca de 95 MB (42 MB na Preparação e 52 MB do `dados_09.zip` na 2.4), mas o download vai do GitHub direto para a máquina do Google: a rede do campus carrega a página do Colab e os resultados. Testar no laboratório.
 - Os tempos em sala são estimativas.
-- O envio de foto da 2.2 (`files.upload()`) e o botão Cancelar não foram testados no Colab real.
 - O tempo da Preparação no Colab (pip do YOLO e downloads) não foi medido; aqui, baixar e descompactar os 4 zips leva poucos segundos, e o pip do YOLO costuma levar cerca de 1 minuto no Colab.
 - Os testes usaram `ferramentas/rodar_notebook.py`.
 - Material pós-curso: o gabarito já está no repositório a pedido do Pedro. A seção "Depois do minicurso" do README ainda é uma ideia.
