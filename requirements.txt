@@ -4,6 +4,7 @@ matplotlib
 pillow
 scipy
 scikit-learn
+opencv-python<5
 opencv-python-headless<5
 transformers
 ultralytics

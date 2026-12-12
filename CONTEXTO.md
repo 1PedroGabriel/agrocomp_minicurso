@@ -1,6 +1,6 @@
 # Contexto do minicurso (para quem for editar este repositório, pessoa ou IA)
 
-Atualizado em 11/12/2026. A estrutura está **congelada**: mude só o que o Pedro pedir.
+Atualizado em 12/12/2026. A estrutura está **congelada**: mude só o que o Pedro pedir.
 
 ## 1. O que é
 
@@ -29,14 +29,7 @@ Atualizado em 11/12/2026. A estrutura está **congelada**: mude só o que o Pedr
 
 Em cada bloco o professor mostra a apresentação e depois a turma faz a prática da mesma seção, com outros dados.
 
-Se atrasar, corte nesta ordem:
-1. quem já programa pula os passos 1 a 3 da prática 1;
-2. o passo 5 da prática 2.2 (limiar);
-3. o animal isolado na 2.3.
-
-Se a **tarde** atrasar, o primeiro corte planejado é o animal isolado da 2.3 (apresentação: rodar o passo 5 e só comentar; prática: pular o passo 5 e seguir para o vídeo do curral). No notebook não há marcação de opcional.
-
-O mini-projeto não perde tempo.
+A programação oficial permanece das 8h às 17h. A meta de concluir perto das 15h depende do ritmo de execução. Mantenha todos os passos e antecipe os blocos conforme o andamento, sem apresentações individuais.
 
 ## 3. Regras de conteúdo e de código
 
@@ -56,6 +49,8 @@ O mini-projeto não perde tempo.
 
 ## 4. Decisões e por quê
 
+- **Conferência de 12/12.** Na 2.1, a legenda vermelha pede verificação no campo. Na 2.2, as sete imagens de milho reaparecem nas 22 usadas na comparação. Os rótulos são aproximados e é preciso um novo conjunto para avaliar as escolhas de quantidade e confiança. Na 2.3, na foto de 19 bovinos, os limiares 0,35 e 0,80 dão 18 e 15 detecções. Volte a 0,35 para a lotação. Na 2.4, a máscara de verde pode incluir capim e a dose é simulada.
+
 - **Parte 1 enxuta (10/12).** Era 00 + 1.1 + 1.2, com 1h40. Saíram o Otsu, o transecto de 6 fotos e o vídeo do transecto, porque a Parte 2 não usa nada disso e o título do minicurso pede máquina aprendendo. Ficou o que a Parte 2 usa: ExG, matriz e recorte, Python. A decisão do pasto passou a ser numa foto só: com limiar 0,15, 0,20 e 0,30, a mesma foto dá manter, vedar ou reformar. "Quem escolhe o limiar escolhe a decisão" é a ponte para a 2.1.
 - **K-means na 2.1.** Serve de contraste: primeiro sem rótulo (os grupos saem sem nome), depois com rótulo (Random Forest).
 - **2.2 com transfer learning.** A rede original acerta 7 de 22 folhas de milho do campo. Com uma camada nova (LogisticRegression sobre o vetor de 1280 números) treinada com 10 fotos de campo por doença, acerta 20 de 22, em segundos de CPU. Assim, o "ensinando máquinas" do título é literal na 2.1 e na 2.2. É também onde fica a lição "confiança alta não é acerto" (mudança de domínio).
@@ -69,7 +64,7 @@ O mini-projeto não perde tempo.
 - **Auditoria 2 (10/12 noite).** `calcular_exg` é escrita pelo aluno na seção 1 (passo Seu) e repetida pronta na 2.1 e no B1 da 2.4, para cada seção rodar sozinha depois de uma queda de sessão; por isso não foi para Funções utilitárias. O pip mantém `opencv-python<5` e `opencv-python-headless<5` juntos de propósito: o Colab já traz os dois, e fixar só um deixaria o outro livre para trazer o OpenCV 5. O passo 9 da 2.3 tem uma célula pronta com `Video(..., embed=True)`. Nas células A2 e B2 da 2.4, o `...` cai num `round(...)` e falha na hora.
 - **2.3 e 2.4 (10/12 noite).** Na 2.4, cada pessoa escolhe café ou daninha e trabalha individualmente no próprio lugar. As respostas ficam no notebook. Não há apresentação oral nem sorteio de participantes. Na 2.3, o modelo genérico (YOLO26n, COCO) não acha os bois de drone porque os vê como "bird" (testado nas 6 fotos, imgsz 640 a 1920, conf a partir de 0,01: 0 "cow" nas 4 fotos de rebanho); a apresentação mostra isso e os títulos dizem "modelo genérico (fotos do chão)" e "modelo ajustado com fotos de drone", não "novo contra antigo". O vídeo do curral é o passo 6 da apresentação e os passos 7 a 9 da prática, com linha própria no índice.
 - **Vídeo anotado do curral (10/12 noite, pedido do Pedro).** `contar_passagem(..., saida="x.mp4")` grava cada quadro com caixas, ID, linha e contador (custo medido: +1 s); `agrovisao.mostrar_video` converte para H.264 com ffmpeg (640 px, cerca de 2 a 4 MB) e toca com `Video(embed=True)` (sem embed o Colab não toca arquivo local). Apresentação: passo 6 da 2.3. Prática: passo 8 (brete_2) e passo 9 (o laço grava `*_contado.mp4`; a célula seguinte mostra os vídeos dos lotes com divergência).
-- **Random Forest da 2.1: teste honesto (decisão do Pedro, 11/12).** Mantido o exercício; um passo novo deixa um retângulo de cada classe fora do treino (apresentação: 96%, 60% e 73%; gabarito da prática: 59% e 59%). `class_weight="balanced"` não entrou: no teste honesto quase não muda a acurácia (73,1% → 72,7%). Medição original: Divisão aleatória de pixels: 94,1% (recall boa/fraca/solo 95/96/83); com `class_weight="balanced"`: 93,4% (95/92/94). Deixando um retângulo inteiro de cada classe fora do treino: 96%, 60% e 73% (média ~77%), porque pixels vizinhos no treino e no teste inflam o número. `atributos` já é float32 (38 MB), não float64.
+- **Random Forest da 2.1: teste honesto (decisão do Pedro, 11/12).** Mantido o exercício; um passo novo deixa um retângulo de cada classe fora do treino (apresentação: 96%, 60% e 73%; gabarito da prática: 64% e 54% com os retângulos de referência). `class_weight="balanced"` não entrou: no teste honesto quase não muda a acurácia (73,1% → 72,7%). Medição original: Divisão aleatória de pixels: 94,1% (recall boa/fraca/solo 95/96/83); com `class_weight="balanced"`: 93,4% (95/92/94). Deixando um retângulo inteiro de cada classe fora do treino: 96%, 60% e 73% (média ~77%), porque pixels vizinhos no treino e no teste inflam o número. `atributos` já é float32 (38 MB), não float64.
 - **Prática 2.1 com atributos prontos (11/12, aprovado pelo Pedro).** A célula de ExG, textura e `atributos` vem pronta ("rode sem alterar"), logo depois dos retângulos. O aluno escolhe os retângulos, treina, lê a matriz e o mapa.
 - **Prática 2.1 com treino e mapas prontos (11/12).** O exercício pede pelo menos dois retângulos separados por classe. Uma célula confere as coordenadas e a ausência de sobreposição, treina os modelos de cinco e três classes e mostra os dois mapas e a matriz do modelo de cinco classes. O teste com retângulos reservados usa sempre as cinco classes. A decisão vem da comparação do mesmo trecho da estrada nos dois mapas.
 - **Revisão final dos notebooks (11/12).** Na 2.2, a apresentação compara a rede original com 38 classes, a rede original limitada às duas doenças e a camada nova nas mesmas 22 fotos. A dica da prática indica as duas substituições de `campo` por `milho`. Na 2.3, o YOLO26n genérico e o YOLOv8n de drone diferem em versão e treino, a prática conserva a resolução ao escolher o limiar e refazer a lotação, e o trecho do curral importa o YOLO para iniciar direto pelo vídeo. A decisão sobre os lotes usa `pulo=1`. A 2.4 usa a escala de 0 a 100 para o percentual do café. Os sumários listam as atividades e o fechamento.

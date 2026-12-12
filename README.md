@@ -25,10 +25,10 @@ Ao longo do dia, a regra passa de nós para a máquina:
 | Etapa | Quem faz a regra | Onde |
 | --- | --- | --- |
 | Limiar | Usuário| Parte 1 |
-| K-means | a máquina agrupa os pixels sozinha, sem exemplos | 2.1 |
+| K-means | a máquina agrupa os pixels sozinha, sem rótulos | 2.1 |
 | Random Forest | a máquina aprende com exemplos que você marca | 2.1 |
 | Rede neural pré-treinada + camada nova | aprendeu com 54 mil fotos de laboratório; você treina a última camada com fotos de campo | 2.2 |
-| YOLO | rede neural que detecta objetos: bois, cerejas de café, plantas daninhas; na daninha, a caixa vira máscara da folha (segmentação) | 2.3 e 2.4 |
+| YOLO | rede neural que detecta objetos: bois, cerejas de café, plantas daninhas; na daninha, o ExG estima a máscara de verde dentro das caixas | 2.3 e 2.4 |
 
 ## Seções
 
@@ -46,7 +46,7 @@ Ao longo do dia, a regra passa de nós para a máquina:
 ## Arquivos
 
 - `praticas.ipynb` (para fazer) e `apresentacao.ipynb` (demonstração): cada um com a Parte 1 e a Parte 2, separadas por seções.
-- `pacotes/`: dados e modelos em zip, baixados pela célula de Preparação (e na seção 2.4). Tudo funciona sem login e sem chave de API.
+- `pacotes/`: dados e modelos em zip, baixados pela célula de Preparação (e na seção 2.4). Os dados são públicos. Para executar no Colab, basta a conta Google.
 - `FONTES_DOS_DADOS.md`: origem e licença de cada dado e modelo.
 - `CONTEXTO.md`: contexto, regras, decisões e como testar (para quem for editar o material).
 - `requirements.txt` e `ferramentas/`: para rodar e testar fora do Colab.
